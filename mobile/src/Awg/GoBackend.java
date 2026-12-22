@@ -1,0 +1,1 @@
+package org.amnezia.awg; public class GoBackend{static{System.loadLibrary("am-go");}public static native int awgTurnOn(String name,int fd,String config,String dir);public static native void awgTurnOff(int id);public static native int awgGetSocketV4(int id);public static native int awgGetSocketV6(int id);public static native String awgGetConfig(int id);}

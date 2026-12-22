@@ -1,0 +1,30 @@
+A2Box 12 | Windows x64 | independent unsigned preview | Desktop Runtime bundled
+Extract into a trusted folder. Exit older builds. Launch A2Box.exe. Settings switches English / فارسی.
+The red close button hides the window. Double-click the tray icon to reopen. Exit completely is available in Settings and the tray. Disconnect explicitly before upgrading.
+Xray TUN on uses sing-box and needs elevation. Xray TUN off sets the current user Windows proxy for compatible apps and keeps SOCKS on 127.0.0.1:10808. Disconnect restores the previous proxy if it is still controlled by A2Box. If an abnormal shutdown leaves the proxy set, relaunch A2Box or check Windows Settings > Network & Internet > Proxy. Do not run competing proxy managers at the same time.
+TUN uses sing-box with strict routing and a proxied DNS resolver. Xray endpoint resolution may use local DNS before startup. No persistent kill switch. Crashes can leave processes or routes active or restore direct access. Do not rely on leak protection. Disconnect explicitly before closing.
+Settings apply to Xray only. Domain detection is best effort. Direct apps skip Xray. App rules use executable names. DNS can still use the proxy. Endpoint tests are not VPN handshakes.
+WG / AWG > select engine > import plain conf. First connect opens the bundled vendor installer if needed. Finish installation and retry. Native routes and DNS follow your profile. Check IPv4 and IPv6 coverage. Native service may persist after a crash. Check A2BoxNative in the vendor client. Native config is plaintext under %LOCALAPPDATA%\A2Box while active and may remain after a crash. Saved profile list uses Windows DPAPI.
+Components and sources
+https://github.com/XTLS/Xray-core/releases/tag/v26.11.9
+https://github.com/SagerNet/sing-box/releases/tag/v1.14.10
+https://github.com/Loyalsoldier/v2ray-rules-dat
+https://github.com/micjahn/ZXing.Net (0.16.10 Apache 2.0)
+https://download.wireguard.com/windows-client/ (1.1.1)
+https://github.com/amnezia-vpn/amneziawg-windows-client/releases/tag/3.1.0
+Smart Connect selects the fastest successful Xray HTTP or HTTPS check. Ping All uses ICMP for native profiles. Traffic counters reflect tunnel adapter statistics when available. This is a Windows implementation based on Android screenshots, not the original Android application.
+Configs > + > Subscription accepts HTTPS text or Base64 links. Update refreshes quota if the provider returns Subscription-Userinfo. Missing data is shown as a dash. Treat URLs as private.
+Map uses Natural Earth 1:110m admin boundaries (public domain). Geolocation is optional. When enabled ipwho.is and, on lookup failure, ipapi.co see the public IP before connecting and the exit IP (Xray uses SOCKS, native uses the OS route). The curve links estimated locations and does not trace intermediate hops.
+HTTPS checks use Google generate_204 twice and report the best successful round trip. Auto retries using gstatic.com and cloudflare.com. ICMP checks for native profiles only test the server host. Logs are local session events. Google services routes matching Google hosts to the selected Xray outbound and blocks UDP 443 for key Google domains to favor TCP. Excluded applications and blocking rules take priority. HTTP checks are unauthenticated and do not imply account eligibility or regional availability.
+https://support.google.com/flow/answer/16353333
+https://support.google.com/gemini/answer/13575153
+https://antigravity.google/docs/troubleshooting/
+Twemoji graphics by Twitter and contributors, https://github.com/twitter/twemoji v14.0.2, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . See Emoji/LICENSE-GRAPHICS.
+Vazirmatn license in Fonts/OFL.txt.
+Source archive builds with .NET 8 SDK. Extract source into app and copy the cores folder next to app. Copy zxing.dll from the portable package to cores. Run dotnet build app/A2Box.csproj.
+
+Ad blocking uses ad domain rules and AdGuard DNS (Xray TUN only). Video ads sharing content hosts may remain. The test destination and latency samples appear in Settings > Logs.
+
+Microsoft uses HTTP with an expected body. No TCP fallback is displayed. Updates preserve the previous program directory as a rollback copy.
+
+

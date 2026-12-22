@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Xray-linux-64.zip",
+    "size": 16754078,
+    "digest": "sha256:b651f7e1d9966ee2c1b1ee1bf8b52c72771824d3065dce96bbc8bcc19ed95f82",
+    "browser_download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-64.zip"
+  },
+  {
+    "name": "Xray-linux-arm64-v8a.zip",
+    "size": 15231921,
+    "digest": "sha256:64ed6858982a7f5eb85d88b811089063bd4f17561f4c8f44e0f1dc8e6f6430be",
+    "browser_download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-arm64-v8a.zip"
+  },
+  {
+    "name": "Xray-macos-64.zip",
+    "size": 16509590,
+    "digest": "sha256:488963e676e06f5e48547f9dd38116aaca8de4234959b4272ae8f284e658dfd0",
+    "browser_download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-macos-64.zip"
+  },
+  {
+    "name": "Xray-macos-arm64-v8a.zip",
+    "size": 15319055,
+    "digest": "sha256:233f0c66681cd0726f81a6b2b6ed6a5710869e312047b522e46ed53035bebd26",
+    "browser_download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-macos-arm64-v8a.zip"
+  }
+]

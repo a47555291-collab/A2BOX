@@ -1,0 +1,1 @@
+package com.wireguard.android.backend; public class GoBackend{static{System.loadLibrary("wg-go");}public static native int wgTurnOn(String name,int fd,String config);public static native void wgTurnOff(int id);public static native int wgGetSocketV4(int id);public static native int wgGetSocketV6(int id);public static native String wgGetConfig(int id);}

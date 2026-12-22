@@ -1,0 +1,12 @@
+A2Box Android 12 preview
+Xray-core v26.11.9 | https://github.com/XTLS/Xray-core | MPL-2.0
+WireGuard Android 1.4.0 and AmneziaWG Android 2.3.7 native libraries from com.zaneschepke on Maven Central
+https://github.com/zaneschepke/wireguard-android
+https://github.com/zaneschepke/amneziawg-android
+hev-socks5-tunnel 1.0.1 | https://github.com/heiher/hev-socks5-tunnel
+ZXing core 3.5.3 | https://github.com/zxing/zxing | Apache 2.0
+Vazirmatn bold | https://github.com/rastikerdar/vazirmatn | OFL
+Natural Earth 110m | public domain
+GeoSite | https://github.com/Loyalsoldier/v2ray-rules-dat
+
+
